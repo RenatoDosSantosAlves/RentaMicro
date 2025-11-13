@@ -1,0 +1,7 @@
+/contratos-api/target/
+/risco-calc-api/target/
+/frontend/node_modules/
+.idea/
+.vscode/
+*.iml
+
